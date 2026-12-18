@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Checkout — Maagau</title>
+<meta name="claude:search" content="Checkout page preview for the Maagau store with contact and shipping address fields, a payment method picker offering UPI, card, net banking and cash on delivery, and an order summary panel. Clearly marked as a design preview that takes no payment.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="shopify/assets/mg-theme.css">
+<link rel="stylesheet" href="shopify/assets/mg-site.css">
+<link rel="stylesheet" href="shopify/assets/mg-cart.css">
+</head>
+<body>
+
+<a class="mg-skip" href="#main">Skip to content</a>
+
+<div class="mg-ann">FREE SHIPPING ACROSS INDIA ABOVE <em>₹499</em><span class="sm-hide"> &nbsp;·&nbsp; 7-DAY EASY REPLACEMENT</span></div>
+
+<header class="mg-header">
+  <div class="mg-wrap">
+    <a href="index.html" class="mg-logo" aria-label="Maagau home">
+      <svg viewBox="0 0 40 40" aria-hidden="true">
+        <path d="M7 30V12.5c0-1.6 2-2.3 3-1l6 8 6-8c1-1.3 3-.6 3 1V30" fill="none"
+              stroke="#006072" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M27 9c4.6 0 8 3.2 8 7.6 0 4.4-3.4 7.4-8 7.4 0-5 0-10 0-15z" fill="#a2c600"/>
+      </svg>
+      <span>Maagau</span>
+    </a>
+    <nav class="mg-nav" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="collection.html" aria-current="page">Shop</a>
+      <a href="product.html">Toning Belt</a>
+      <a href="index.html#how">How it works</a>
+      <a href="index.html#need">Shop by need</a>
+      <a href="product.html#faq">Help</a>
+    </nav>
+    <div class="mg-head-icons">
+      <button type="button" aria-label="Search">
+        <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+      </button>
+      <button type="button" aria-label="Account">
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6 8-6s8 2 8 6"/></svg>
+      </button>
+      <button type="button" aria-label="Open cart" data-mg-cart-open>
+        <svg viewBox="0 0 24 24"><path d="M5 7h14l-1.2 13H6.2L5 7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg>
+        <span class="mg-cart-count" data-mg-cart-count hidden>0</span>
+      </button>
+      <button class="mg-burger" type="button" aria-label="Menu" data-mg-drawer-open>
+        <svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="mg-scrim" data-mg-scrim></div>
+<aside class="mg-drawer" data-mg-drawer aria-label="Menu">
+  <header>
+    <strong>Menu</strong>
+    <button class="close" type="button" aria-label="Close menu" data-mg-drawer-close>&times;</button>
+  </header>
+  <nav>
+    <a href="index.html">Home <span>→</span></a>
+    <a href="collection.html">Shop all <span>→</span></a>
+    <a href="product.html">EMS Toning Belt <span>→</span></a>
+    <a href="index.html#how">How it works <span>→</span></a>
+    <a href="index.html#need">Shop by need <span>→</span></a>
+    <a href="product.html#faq">FAQs <span>→</span></a>
+  </nav>
+  <footer>
+    <a class="mg-btn block" href="product.html">Shop the belt</a>
+  </footer>
+</aside>
+
+<main id="main" class="mg-wrap">
+  <nav class="mg-crumbs" aria-label="Breadcrumb">
+    <a href="index.html">Home</a><span>/</span><a href="cart.html">Cart</a><span>/</span><span aria-current="page">Checkout</span>
+  </nav>
+
+  <h1 style="font-size:clamp(26px,3.6vw,36px);font-weight:600;letter-spacing:-.02em;margin:0 0 18px">Checkout</h1>
+  <div class="mg-demo-note"><b>Preview.</b> This is a design preview, not a live shop. No payment is taken and no order is placed. On the real Shopify store this step is Shopify&rsquo;s own secure checkout, which handles UPI, cards, net banking, wallets and COD.</div>
+
+  <form class="mg-checkout" id="mg-checkout-form" novalidate>
+    <div>
+      <section class="mg-step">
+        <h2><i>1</i> Contact</h2>
+        <div class="mg-fields">
+          <div class="mg-field full">
+            <label for="ck-email">Email</label>
+            <input id="ck-email" name="email" type="email" autocomplete="email" placeholder="you@email.com" required>
+            <span class="err">Enter a valid email address.</span>
+          </div>
+          <div class="mg-field full">
+            <label for="ck-phone">Mobile number</label>
+            <input id="ck-phone" name="phone" type="tel" inputmode="numeric" autocomplete="tel" placeholder="10-digit mobile number" required>
+            <span class="err">Enter a 10-digit Indian mobile number.</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="mg-step">
+        <h2><i>2</i> Delivery address</h2>
+        <div class="mg-fields">
+          <div class="mg-field"><label for="ck-first">First name</label>
+            <input id="ck-first" name="first" autocomplete="given-name" required><span class="err">Required.</span></div>
+          <div class="mg-field"><label for="ck-last">Last name</label>
+            <input id="ck-last" name="last" autocomplete="family-name" required><span class="err">Required.</span></div>
+          <div class="mg-field full"><label for="ck-addr">Address</label>
+            <input id="ck-addr" name="address" autocomplete="street-address" placeholder="House no., building, street" required><span class="err">Required.</span></div>
+          <div class="mg-field full"><label for="ck-addr2">Apartment, landmark (optional)</label>
+            <input id="ck-addr2" name="address2" autocomplete="address-line2"></div>
+          <div class="mg-field"><label for="ck-city">City</label>
+            <input id="ck-city" name="city" autocomplete="address-level2" required><span class="err">Required.</span></div>
+          <div class="mg-field"><label for="ck-pin">PIN code</label>
+            <input id="ck-pin" name="pin" inputmode="numeric" autocomplete="postal-code" required><span class="err">Enter a 6-digit PIN code.</span></div>
+          <div class="mg-field full"><label for="ck-state">State</label>
+            <select id="ck-state" name="state" required>
+              <option value="">Choose a state</option>
+              <option>Andhra Pradesh</option><option>Assam</option><option>Bihar</option><option>Chhattisgarh</option>
+              <option>Delhi</option><option>Goa</option><option>Gujarat</option><option>Haryana</option>
+              <option>Himachal Pradesh</option><option>Jharkhand</option><option>Karnataka</option><option>Kerala</option>
+              <option>Madhya Pradesh</option><option>Maharashtra</option><option>Odisha</option><option>Punjab</option>
+              <option>Rajasthan</option><option>Tamil Nadu</option><option>Telangana</option><option>Uttar Pradesh</option>
+              <option>Uttarakhand</option><option>West Bengal</option>
+            </select><span class="err">Choose a state.</span></div>
+        </div>
+      </section>
+
+      <section class="mg-step">
+        <h2><i>3</i> Payment</h2>
+        <div class="mg-pays">
+          <label class="mg-pay">
+            <input type="radio" name="pay" value="UPI" checked>
+            <span class="dot"></span>
+            <span class="txt"><b>UPI</b><small>GPay, PhonePe, Paytm — you approve it in your own app</small></span>
+            <span class="tag">Most used</span>
+          </label>
+          <label class="mg-pay">
+            <input type="radio" name="pay" value="Card">
+            <span class="dot"></span>
+            <span class="txt"><b>Credit / debit card</b><small>Entered on the payment provider&rsquo;s secure page, never on this site</small></span>
+          </label>
+          <label class="mg-pay">
+            <input type="radio" name="pay" value="Net banking">
+            <span class="dot"></span>
+            <span class="txt"><b>Net banking</b><small>All major Indian banks</small></span>
+          </label>
+          <label class="mg-pay">
+            <input type="radio" name="pay" value="Cash on delivery">
+            <span class="dot"></span>
+            <span class="txt"><b>Cash on delivery</b><small>Pay the courier when it arrives</small></span>
+            <span class="tag">+ ₹49</span>
+          </label>
+        </div>
+        <p class="mg-cart-note" style="text-align:left;margin-top:12px">
+          Card and UPI details are never typed into this site. On the live store the payment
+          happens on Shopify&rsquo;s own checkout, or your payment provider&rsquo;s page.
+        </p>
+      </section>
+    </div>
+
+    <aside class="mg-summary">
+      <h2>Order summary</h2>
+      <ul class="mg-mini" data-ck-mini></ul>
+      <div class="mg-sum-row"><span>Subtotal</span><b data-ck-sub>₹0</b></div>
+      <div class="mg-sum-row" data-ck-saved-row hidden><span>You save</span><b data-ck-saved>₹0</b></div>
+      <div class="mg-sum-row free"><span>Shipping</span><b data-ck-ship>Free</b></div>
+      <div class="mg-sum-row" data-ck-cod-row hidden><span>COD handling</span><b>₹49</b></div>
+      <div class="mg-sum-total"><span>Total</span><b data-ck-total>₹0</b></div>
+      <button class="mg-btn block" type="submit" form="mg-checkout-form" style="margin-top:18px">PLACE ORDER</button>
+      <a class="mg-btn ghost block sm" href="cart.html" style="margin-top:10px">Back to cart</a>
+      <p class="mg-cart-note" style="margin-top:12px">Preview only &mdash; nothing is charged.</p>
+    </aside>
+  </form>
+</main>
+
+<footer class="mg-footer">
+  <div class="mg-wrap">
+    <div class="mg-footer-grid">
+      <div>
+        <div class="logo">Maa<span>gau</span></div>
+        <p class="blurb">Your wellness. Your routine. Your Maagau. Everyday comfort devices, made simple enough to actually use.</p>
+      </div>
+      <div>
+        <h4>Shop</h4>
+        <ul><li><a href="collection.html">All products</a></li><li><a href="product.html">EMS Toning Belt</a></li><li><a href="collection.html">Accessories</a></li><li><a href="collection.html">Combos</a></li></ul>
+      </div>
+      <div>
+        <h4>Help</h4>
+        <ul><li><a href="#">Track order</a></li><li><a href="#">Shipping policy</a></li><li><a href="#">Returns &amp; replacement</a></li><li><a href="#">Contact us</a></li></ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul><li><a href="#">About</a></li><li><a href="#">Privacy policy</a></li><li><a href="#">Terms of service</a></li><li><a href="#">Bulk orders</a></li></ul>
+      </div>
+    </div>
+    <div class="mg-footer-bot">
+      <span>© <span class="ph">[Your company]</span>. All rights reserved.</span>
+      <span>Not a medical device. For general wellness and relaxation only.</span>
+    </div>
+  </div>
+</footer>
+<!-- ============ CART DRAWER (shared) ============ -->
+<div class="mg-cart-scrim" data-mg-cart-scrim></div>
+<aside class="mg-cart-drawer" data-mg-cart-drawer aria-label="Your cart">
+  <header>
+    <strong>Your cart</strong>
+    <button class="close" type="button" aria-label="Close cart" data-mg-cart-close>&times;</button>
+  </header>
+  <div class="mg-cart-body" data-mg-cart-body></div>
+  <footer class="mg-cart-foot" data-mg-cart-foot hidden>
+    <div class="mg-ship-bar">
+      <span data-mg-cart-ship></span>
+      <span class="mg-ship-rail"><span data-mg-cart-ship-fill style="width:0%"></span></span>
+    </div>
+    <div class="mg-cart-saved" data-mg-cart-saved hidden></div>
+    <div class="mg-cart-sum"><span>Subtotal</span><b data-mg-cart-sub>₹0</b></div>
+    <a class="mg-btn block" href="checkout.html" data-mg-checkout>CHECKOUT</a>
+    <a class="mg-btn ghost block sm" href="cart.html">View cart</a>
+    <p class="mg-cart-note">Taxes included. Shipping calculated at checkout.</p>
+  </footer>
+</aside>
+
+<div class="mg-toast" data-mg-toast role="status" aria-live="polite">
+  <svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7"/></svg>
+  <span data-mg-toast-text></span>
+</div>
+
+<button class="mg-top" type="button" data-mg-top aria-label="Back to top">
+  <svg viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+</button>
+
+<script src="shopify/assets/mg-cart.js" defer></script>
+<script src="shopify/assets/mg-site.js" defer></script>
+
+<script src="shopify/assets/mg-cart.js" defer></script>
+<script src="shopify/assets/mg-site.js" defer></script>
+<script>
+(function () {
+  var form = document.getElementById('mg-checkout-form');
+  var cart = null;
+
+  function cod() {
+    var r = form.querySelector('input[name="pay"]:checked');
+    return r && r.value === 'Cash on delivery';
+  }
+
+  function paint() {
+    if (!cart) return;
+    var inr = window.MGCart.inr;
+    var mini = document.querySelector('[data-ck-mini]');
+    mini.innerHTML = cart.items.map(function (i) {
+      return '<li><span class="pic"><img src="' + i.image + '" alt=""><b>' + i.qty + '</b></span>' +
+        '<span class="nm">' + i.title + (i.variant ? '<span>' + i.variant + '</span>' : '') + '</span>' +
+        '<span class="pr">' + inr(i.price * i.qty) + '</span></li>';
+    }).join('');
+
+    var saved = cart.mrpTotal - cart.subtotal;
+    var ship = cart.subtotal >= 499 ? 0 : 49;
+    var fee = cod() ? 49 : 0;
+    document.querySelector('[data-ck-sub]').textContent = inr(cart.subtotal);
+    document.querySelector('[data-ck-saved-row]').hidden = saved <= 0;
+    document.querySelector('[data-ck-saved]').textContent = '\u2212 ' + inr(saved);
+    document.querySelector('[data-ck-ship]').textContent = ship ? inr(ship) : 'Free';
+    document.querySelector('[data-ck-cod-row]').hidden = !fee;
+    document.querySelector('[data-ck-total]').textContent = inr(cart.subtotal + ship + fee);
+  }
+
+  document.addEventListener('mg:cart', function (e) {
+    cart = e.detail;
+    if (!cart.items.length) { window.location.replace('cart.html'); return; }
+    paint();
+  });
+  form.addEventListener('change', function (e) { if (e.target.name === 'pay') paint(); });
+
+  function bad(field, ok) {
+    field.closest('.mg-field').classList.toggle('is-bad', !ok);
+    return ok;
+  }
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var f = form.elements, ok = true;
+    ok = bad(f.email, /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(f.email.value.trim())) && ok;
+    ok = bad(f.phone, /^[6-9]\d{9}$/.test(f.phone.value.replace(/\D/g, ''))) && ok;
+    ok = bad(f.first, f.first.value.trim().length > 0) && ok;
+    ok = bad(f.last,  f.last.value.trim().length > 0) && ok;
+    ok = bad(f.address, f.address.value.trim().length > 3) && ok;
+    ok = bad(f.city, f.city.value.trim().length > 1) && ok;
+    ok = bad(f.pin, /^\d{6}$/.test(f.pin.value.trim())) && ok;
+    ok = bad(f.state, f.state.value !== '') && ok;
+    if (!ok) {
+      var first = form.querySelector('.mg-field.is-bad input, .mg-field.is-bad select');
+      if (first) { first.focus(); first.scrollIntoView({ block: 'center', behavior: 'smooth' }); }
+      return;
+    }
+
+    var ship = cart.subtotal >= 499 ? 0 : 49;
+    var fee = cod() ? 49 : 0;
+    try {
+      sessionStorage.setItem('mg_order', JSON.stringify({
+        no: 'MG' + Date.now().toString().slice(-8),
+        email: f.email.value.trim(),
+        name: f.first.value.trim() + ' ' + f.last.value.trim(),
+        city: f.city.value.trim(),
+        pin: f.pin.value.trim(),
+        pay: form.querySelector('input[name="pay"]:checked').value,
+        total: cart.subtotal + ship + fee,
+        count: cart.count
+      }));
+    } catch (err) {}
+    window.MGCart.clear().then(function () { window.location.href = 'order.html'; });
+  });
+})();
+</script>
+</body>
+</html>

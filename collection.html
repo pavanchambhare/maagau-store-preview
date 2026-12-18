@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shop all — Maagau</title>
+<meta name="claude:search" content="Collection or category listing page for Maagau, an Indian wellness brand selling an EMS body toning belt. It shows a breadcrumb trail, a page heading, filter chips, a sort dropdown and a responsive grid of product cards with prices, discount badges and add-to-cart buttons. Teal and lime brand colours with scroll-reveal animation.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="shopify/assets/mg-theme.css">
+<link rel="stylesheet" href="shopify/assets/mg-site.css">
+<link rel="stylesheet" href="shopify/assets/mg-cart.css">
+</head>
+<body>
+
+<a class="mg-skip" href="#main">Skip to content</a>
+
+<div class="mg-ann">FREE SHIPPING ACROSS INDIA ABOVE <em>₹499</em><span class="sm-hide"> &nbsp;·&nbsp; 7-DAY EASY REPLACEMENT</span></div>
+
+<header class="mg-header">
+  <div class="mg-wrap">
+    <a href="index.html" class="mg-logo" aria-label="Maagau home">
+      <svg viewBox="0 0 40 40" aria-hidden="true">
+        <path d="M7 30V12.5c0-1.6 2-2.3 3-1l6 8 6-8c1-1.3 3-.6 3 1V30" fill="none"
+              stroke="#006072" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M27 9c4.6 0 8 3.2 8 7.6 0 4.4-3.4 7.4-8 7.4 0-5 0-10 0-15z" fill="#a2c600"/>
+      </svg>
+      <span>Maagau</span>
+    </a>
+    <nav class="mg-nav" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="collection.html" aria-current="page">Shop</a>
+      <a href="product.html">Toning Belt</a>
+      <a href="index.html#how">How it works</a>
+      <a href="index.html#need">Shop by need</a>
+      <a href="product.html#faq">Help</a>
+    </nav>
+    <div class="mg-head-icons">
+      <button type="button" aria-label="Search">
+        <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+      </button>
+      <button type="button" aria-label="Account">
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6 8-6s8 2 8 6"/></svg>
+      </button>
+      <button type="button" aria-label="Open cart" data-mg-cart-open>
+        <svg viewBox="0 0 24 24"><path d="M5 7h14l-1.2 13H6.2L5 7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg>
+        <span class="mg-cart-count" data-mg-cart-count hidden>0</span>
+      </button>
+      <button class="mg-burger" type="button" aria-label="Menu" data-mg-drawer-open>
+        <svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="mg-scrim" data-mg-scrim></div>
+<aside class="mg-drawer" data-mg-drawer aria-label="Menu">
+  <header>
+    <strong>Menu</strong>
+    <button class="close" type="button" aria-label="Close menu" data-mg-drawer-close>&times;</button>
+  </header>
+  <nav>
+    <a href="index.html">Home <span>→</span></a>
+    <a href="collection.html">Shop all <span>→</span></a>
+    <a href="product.html">EMS Toning Belt <span>→</span></a>
+    <a href="index.html#how">How it works <span>→</span></a>
+    <a href="product.html#faq">FAQs <span>→</span></a>
+  </nav>
+  <footer><a class="mg-btn block" href="product.html">Shop the belt</a></footer>
+</aside>
+
+<main id="main">
+  <div class="mg-wrap">
+
+    <nav class="mg-crumbs" aria-label="Breadcrumb">
+      <a href="index.html">Home</a><span>/</span><span aria-current="page">Shop all</span>
+    </nav>
+
+    <div class="mg-coll-head">
+      <div data-reveal="left">
+        <h1>Shop all</h1>
+        <p>One belt, a few ways to buy it — plus the spares. Everything is cordless, rechargeable
+           and needs no gel pads.</p>
+      </div>
+      <div class="mg-coll-tools" data-reveal="right">
+        <label class="visually-hidden" for="sort" style="position:absolute;left:-9999px">Sort by</label>
+        <select class="mg-select" id="sort">
+          <option>Featured</option>
+          <option>Price: low to high</option>
+          <option>Price: high to low</option>
+          <option>Newest</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="mg-chipbar" data-reveal="fade">
+      <button class="mg-tab" type="button" aria-selected="true">All</button>
+      <button class="mg-tab" type="button" aria-selected="false">Belts</button>
+      <button class="mg-tab" type="button" aria-selected="false">Combos</button>
+      <button class="mg-tab" type="button" aria-selected="false">Accessories</button>
+    </div>
+
+    <div class="mg-grid" data-stagger style="padding-bottom:16px">
+
+      <article class="mg-pcard mg-lift" data-reveal>
+        <a class="media mg-zoom" href="product.html">
+          <img src="shopify/assets/mg-img-belt.jpg" alt="Maagau EMS Body Toning Belt" loading="lazy">
+          <span class="flags"><span class="sale">Bestseller</span></span>
+          <span class="rate"><svg viewBox="0 0 24 24"><path d="M12 2l3 6.5 7 .9-5 4.9 1.2 7L12 18l-6.2 3.3L7 14.3l-5-4.9 7-.9L12 2z"/></svg><span class="ph">4.4</span></span>
+        </a>
+        <div class="body">
+          <h3><a href="product.html">EMS Body Toning Belt</a></h3>
+          <div class="price"><b>₹<span class="ph">1,299</span></b> <s>₹<span class="ph">2,999</span></s> <em>57% OFF</em></div>
+          <button class="mg-btn sm block" type="button" data-mg-add data-id="belt-only" data-title="EMS Body Toning Belt" data-price="1299" data-image="shopify/assets/mg-img-belt.jpg" data-url="product.html" data-variant="Belt only" data-mrp="2999">ADD TO CART</button>
+        </div>
+      </article>
+
+      <article class="mg-pcard mg-lift" data-reveal>
+        <a class="media mg-zoom" href="product.html">
+          <img src="shopify/assets/mg-img-inbox.jpg" alt="Toning belt with extension belt" loading="lazy">
+          <span class="flags"><span>With extension belt</span></span>
+        </a>
+        <div class="body">
+          <h3><a href="product.html">Toning Belt + Extension</a></h3>
+          <div class="price"><b>₹<span class="ph">1,699</span></b> <s>₹<span class="ph">3,999</span></s> <em>58% OFF</em></div>
+          <button class="mg-btn sm block" type="button" data-mg-add data-id="belt-ext" data-title="Toning Belt + Extension" data-price="1699" data-image="shopify/assets/mg-img-inbox.jpg" data-url="product.html" data-variant="Belt + Extension" data-mrp="3999">ADD TO CART</button>
+        </div>
+      </article>
+
+      <article class="mg-pcard mg-lift" data-reveal>
+        <a class="media mg-zoom" href="product.html">
+          <img src="shopify/assets/mg-img-worn.jpg" alt="Couple combo, two belts" loading="lazy">
+          <span class="flags"><span class="sale">Best value</span></span>
+        </a>
+        <div class="body">
+          <h3><a href="product.html">Couple Combo — 2 Belts</a></h3>
+          <div class="price"><b>₹<span class="ph">2,299</span></b> <s>₹<span class="ph">5,998</span></s> <em>62% OFF</em></div>
+          <button class="mg-btn sm block" type="button" data-mg-add data-id="combo-2" data-title="Couple Combo — 2 Belts" data-price="2299" data-image="shopify/assets/mg-img-worn.jpg" data-url="product.html" data-variant="2 belts" data-mrp="5998">ADD TO CART</button>
+        </div>
+      </article>
+
+      <article class="mg-pcard mg-lift" data-reveal>
+        <a class="media mg-zoom" href="product.html">
+          <img src="shopify/assets/mg-img-remote.jpg" alt="Spare wireless remote" loading="lazy">
+          <span class="flags"><span>Accessory</span></span>
+        </a>
+        <div class="body">
+          <h3><a href="product.html">Spare Wireless Remote</a></h3>
+          <div class="price"><b>₹<span class="ph">399</span></b></div>
+          <button class="mg-btn sm block ghost" type="button" data-mg-add data-id="sp-remote" data-title="Spare Wireless Remote" data-price="399" data-image="shopify/assets/mg-img-remote.jpg" data-url="product.html">ADD TO CART</button>
+        </div>
+      </article>
+
+      <article class="mg-pcard mg-lift" data-reveal>
+        <a class="media mg-zoom" href="product.html">
+          <img src="shopify/assets/mg-img-controller.jpg" alt="Spare main control unit" loading="lazy">
+          <span class="flags"><span>Accessory</span></span>
+        </a>
+        <div class="body">
+          <h3><a href="product.html">Spare Control Unit</a></h3>
+          <div class="price"><b>₹<span class="ph">599</span></b></div>
+          <button class="mg-btn sm block ghost" type="button" data-mg-add data-id="sp-ctrl" data-title="Spare Control Unit" data-price="599" data-image="shopify/assets/mg-img-controller.jpg" data-url="product.html">ADD TO CART</button>
+        </div>
+      </article>
+
+      <article class="mg-pcard mg-lift" data-reveal>
+        <a class="media mg-zoom" href="product.html">
+          <img src="shopify/assets/mg-img-heat.jpg" alt="Extension belt" loading="lazy">
+          <span class="flags"><span>Accessory</span></span>
+        </a>
+        <div class="body">
+          <h3><a href="product.html">Extension Belt</a></h3>
+          <div class="price"><b>₹<span class="ph">299</span></b></div>
+          <button class="mg-btn sm block ghost" type="button" data-mg-add data-id="sp-ext" data-title="Extension Belt" data-price="299" data-image="shopify/assets/mg-img-heat.jpg" data-url="product.html">ADD TO CART</button>
+        </div>
+      </article>
+
+    </div>
+
+    <p style="text-align:center;color:var(--ink-3);font-size:13.5px;padding:10px 0 50px">
+      Showing 6 of 6 products
+    </p>
+
+    <section style="padding-bottom:64px">
+      <div class="mg-band" data-reveal="zoom">
+        <div>
+          <h2>Not sure which pack?</h2>
+          <p>Tell us what you want it for and we will point you at the right one. No hard sell.</p>
+        </div>
+        <form data-mg-subscribe>
+          <input type="email" placeholder="you@email.com" aria-label="Email address" required>
+          <button class="mg-btn lime" type="submit">Ask us</button>
+          <p class="note">Not a medical device. For general wellness and relaxation only.</p>
+        </form>
+      </div>
+    </section>
+
+  </div>
+</main>
+
+<footer class="mg-footer">
+  <div class="mg-wrap">
+    <div class="mg-footer-grid">
+      <div>
+        <div class="logo">Maa<span>gau</span></div>
+        <p class="blurb">Your wellness. Your routine. Your Maagau. Everyday comfort devices, made simple enough to actually use.</p>
+      </div>
+      <div>
+        <h4>Shop</h4>
+        <ul><li><a href="collection.html">All products</a></li><li><a href="product.html">EMS Toning Belt</a></li><li><a href="collection.html">Accessories</a></li><li><a href="collection.html">Combos</a></li></ul>
+      </div>
+      <div>
+        <h4>Help</h4>
+        <ul><li><a href="#">Track order</a></li><li><a href="#">Shipping policy</a></li><li><a href="#">Returns &amp; replacement</a></li><li><a href="#">Contact us</a></li></ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul><li><a href="#">About</a></li><li><a href="#">Privacy policy</a></li><li><a href="#">Terms of service</a></li><li><a href="#">Bulk orders</a></li></ul>
+      </div>
+    </div>
+    <div class="mg-footer-bot">
+      <span>© <span class="ph">[Your company]</span>. All rights reserved.</span>
+      <span>Not a medical device. For general wellness and relaxation only.</span>
+    </div>
+  </div>
+</footer>
+
+
+<!-- ============ CART DRAWER (shared) ============ -->
+<div class="mg-cart-scrim" data-mg-cart-scrim></div>
+<aside class="mg-cart-drawer" data-mg-cart-drawer aria-label="Your cart">
+  <header>
+    <strong>Your cart</strong>
+    <button class="close" type="button" aria-label="Close cart" data-mg-cart-close>&times;</button>
+  </header>
+  <div class="mg-cart-body" data-mg-cart-body></div>
+  <footer class="mg-cart-foot" data-mg-cart-foot hidden>
+    <div class="mg-ship-bar">
+      <span data-mg-cart-ship></span>
+      <span class="mg-ship-rail"><span data-mg-cart-ship-fill style="width:0%"></span></span>
+    </div>
+    <div class="mg-cart-saved" data-mg-cart-saved hidden></div>
+    <div class="mg-cart-sum"><span>Subtotal</span><b data-mg-cart-sub>₹0</b></div>
+    <a class="mg-btn block" href="checkout.html" data-mg-checkout>CHECKOUT</a>
+    <a class="mg-btn ghost block sm" href="cart.html">View cart</a>
+    <p class="mg-cart-note">Taxes included. Shipping calculated at checkout.</p>
+  </footer>
+</aside>
+
+<div class="mg-toast" data-mg-toast role="status" aria-live="polite">
+  <svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7"/></svg>
+  <span data-mg-toast-text></span>
+</div>
+
+<button class="mg-top" type="button" data-mg-top aria-label="Back to top">
+  <svg viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+</button>
+
+<script src="shopify/assets/mg-cart.js" defer></script>
+<script src="shopify/assets/mg-site.js" defer></script>
+</body>
+</html>

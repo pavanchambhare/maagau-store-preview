@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your cart — Maagau</title>
+<meta name="claude:search" content="Shopping cart page for the Maagau store, listing the items added with thumbnails, quantity steppers, a remove button, an order summary with subtotal, savings, shipping and total, and a checkout button.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="shopify/assets/mg-theme.css">
+<link rel="stylesheet" href="shopify/assets/mg-site.css">
+<link rel="stylesheet" href="shopify/assets/mg-cart.css">
+</head>
+<body>
+
+<a class="mg-skip" href="#main">Skip to content</a>
+
+<div class="mg-ann">FREE SHIPPING ACROSS INDIA ABOVE <em>₹499</em><span class="sm-hide"> &nbsp;·&nbsp; 7-DAY EASY REPLACEMENT</span></div>
+
+<header class="mg-header">
+  <div class="mg-wrap">
+    <a href="index.html" class="mg-logo" aria-label="Maagau home">
+      <svg viewBox="0 0 40 40" aria-hidden="true">
+        <path d="M7 30V12.5c0-1.6 2-2.3 3-1l6 8 6-8c1-1.3 3-.6 3 1V30" fill="none"
+              stroke="#006072" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M27 9c4.6 0 8 3.2 8 7.6 0 4.4-3.4 7.4-8 7.4 0-5 0-10 0-15z" fill="#a2c600"/>
+      </svg>
+      <span>Maagau</span>
+    </a>
+    <nav class="mg-nav" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="collection.html" aria-current="page">Shop</a>
+      <a href="product.html">Toning Belt</a>
+      <a href="index.html#how">How it works</a>
+      <a href="index.html#need">Shop by need</a>
+      <a href="product.html#faq">Help</a>
+    </nav>
+    <div class="mg-head-icons">
+      <button type="button" aria-label="Search">
+        <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+      </button>
+      <button type="button" aria-label="Account">
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6 8-6s8 2 8 6"/></svg>
+      </button>
+      <button type="button" aria-label="Open cart" data-mg-cart-open>
+        <svg viewBox="0 0 24 24"><path d="M5 7h14l-1.2 13H6.2L5 7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg>
+        <span class="mg-cart-count" data-mg-cart-count hidden>0</span>
+      </button>
+      <button class="mg-burger" type="button" aria-label="Menu" data-mg-drawer-open>
+        <svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="mg-scrim" data-mg-scrim></div>
+<aside class="mg-drawer" data-mg-drawer aria-label="Menu">
+  <header>
+    <strong>Menu</strong>
+    <button class="close" type="button" aria-label="Close menu" data-mg-drawer-close>&times;</button>
+  </header>
+  <nav>
+    <a href="index.html">Home <span>→</span></a>
+    <a href="collection.html">Shop all <span>→</span></a>
+    <a href="product.html">EMS Toning Belt <span>→</span></a>
+    <a href="index.html#how">How it works <span>→</span></a>
+    <a href="index.html#need">Shop by need <span>→</span></a>
+    <a href="product.html#faq">FAQs <span>→</span></a>
+  </nav>
+  <footer>
+    <a class="mg-btn block" href="product.html">Shop the belt</a>
+  </footer>
+</aside>
+
+<main id="main" class="mg-wrap">
+  <nav class="mg-crumbs" aria-label="Breadcrumb">
+    <a href="index.html">Home</a><span>/</span><span aria-current="page">Cart</span>
+  </nav>
+
+  <h1 style="font-size:clamp(26px,3.6vw,36px);font-weight:600;letter-spacing:-.02em;margin:0 0 20px">Your cart</h1>
+
+  <div class="mg-cartpage">
+    <div class="panel" data-mg-page-lines></div>
+
+    <aside class="mg-summary" data-mg-page-summary hidden>
+      <h2>Order summary</h2>
+      <div class="mg-sum-row"><span>Subtotal</span><b data-sum-sub>₹0</b></div>
+      <div class="mg-sum-row" data-sum-saved-row hidden><span>You save</span><b data-sum-saved>₹0</b></div>
+      <div class="mg-sum-row free"><span>Shipping</span><b data-sum-ship>Free</b></div>
+      <div class="mg-sum-total"><span>Total</span><b data-sum-total>₹0</b></div>
+      <a class="mg-btn block" href="checkout.html" style="margin-top:18px">CHECKOUT</a>
+      <a class="mg-btn ghost block sm" href="collection.html" style="margin-top:10px">Continue shopping</a>
+      <p class="mg-cart-note" style="margin-top:12px">Taxes included. 7-day easy replacement.</p>
+    </aside>
+  </div>
+</main>
+
+<footer class="mg-footer">
+  <div class="mg-wrap">
+    <div class="mg-footer-grid">
+      <div>
+        <div class="logo">Maa<span>gau</span></div>
+        <p class="blurb">Your wellness. Your routine. Your Maagau. Everyday comfort devices, made simple enough to actually use.</p>
+      </div>
+      <div>
+        <h4>Shop</h4>
+        <ul><li><a href="collection.html">All products</a></li><li><a href="product.html">EMS Toning Belt</a></li><li><a href="collection.html">Accessories</a></li><li><a href="collection.html">Combos</a></li></ul>
+      </div>
+      <div>
+        <h4>Help</h4>
+        <ul><li><a href="#">Track order</a></li><li><a href="#">Shipping policy</a></li><li><a href="#">Returns &amp; replacement</a></li><li><a href="#">Contact us</a></li></ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul><li><a href="#">About</a></li><li><a href="#">Privacy policy</a></li><li><a href="#">Terms of service</a></li><li><a href="#">Bulk orders</a></li></ul>
+      </div>
+    </div>
+    <div class="mg-footer-bot">
+      <span>© <span class="ph">[Your company]</span>. All rights reserved.</span>
+      <span>Not a medical device. For general wellness and relaxation only.</span>
+    </div>
+  </div>
+</footer>
+<!-- ============ CART DRAWER (shared) ============ -->
+<div class="mg-cart-scrim" data-mg-cart-scrim></div>
+<aside class="mg-cart-drawer" data-mg-cart-drawer aria-label="Your cart">
+  <header>
+    <strong>Your cart</strong>
+    <button class="close" type="button" aria-label="Close cart" data-mg-cart-close>&times;</button>
+  </header>
+  <div class="mg-cart-body" data-mg-cart-body></div>
+  <footer class="mg-cart-foot" data-mg-cart-foot hidden>
+    <div class="mg-ship-bar">
+      <span data-mg-cart-ship></span>
+      <span class="mg-ship-rail"><span data-mg-cart-ship-fill style="width:0%"></span></span>
+    </div>
+    <div class="mg-cart-saved" data-mg-cart-saved hidden></div>
+    <div class="mg-cart-sum"><span>Subtotal</span><b data-mg-cart-sub>₹0</b></div>
+    <a class="mg-btn block" href="checkout.html" data-mg-checkout>CHECKOUT</a>
+    <a class="mg-btn ghost block sm" href="cart.html">View cart</a>
+    <p class="mg-cart-note">Taxes included. Shipping calculated at checkout.</p>
+  </footer>
+</aside>
+
+<div class="mg-toast" data-mg-toast role="status" aria-live="polite">
+  <svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7"/></svg>
+  <span data-mg-toast-text></span>
+</div>
+
+<button class="mg-top" type="button" data-mg-top aria-label="Back to top">
+  <svg viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+</button>
+
+<script src="shopify/assets/mg-cart.js" defer></script>
+<script src="shopify/assets/mg-site.js" defer></script>
+
+<script src="shopify/assets/mg-cart.js" defer></script>
+<script src="shopify/assets/mg-site.js" defer></script>
+<script>
+document.addEventListener('mg:cart', function (e) {
+  var c = e.detail, box = document.querySelector('[data-mg-page-lines]');
+  var sum = document.querySelector('[data-mg-page-summary]');
+  if (!box) return;
+  var inr = window.MGCart.inr;
+
+  if (!c.items.length) {
+    box.innerHTML = '<div class="mg-cart-empty">' +
+      '<svg viewBox="0 0 24 24"><path d="M5 7h14l-1.2 13H6.2L5 7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg>' +
+      '<p>Your cart is empty.</p><a class="mg-btn sm" href="collection.html">Shop the belt</a></div>';
+    sum.hidden = true;
+    return;
+  }
+  sum.hidden = false;
+
+  box.innerHTML = '<ul class="mg-lines">' + c.items.map(function (i) {
+    return '<li class="mg-line" data-key="' + i.key + '">' +
+      '<a class="thumb" href="' + i.url + '"><img src="' + i.image + '" alt=""></a>' +
+      '<div class="info"><a class="name" href="' + i.url + '">' + i.title + '</a>' +
+      (i.variant ? '<span class="var">' + i.variant + '</span>' : '') +
+      '<div class="row"><span class="stepper">' +
+        '<button type="button" data-mg-dec aria-label="Decrease quantity">&minus;</button>' +
+        '<span class="n">' + i.qty + '</span>' +
+        '<button type="button" data-mg-inc aria-label="Increase quantity">+</button></span>' +
+      '<span class="money"><b>' + inr(i.price * i.qty) + '</b>' +
+        (i.mrp > i.price ? '<s>' + inr(i.mrp * i.qty) + '</s>' : '') + '</span></div></div>' +
+      '<button class="kill" type="button" data-mg-remove aria-label="Remove">&times;</button></li>';
+  }).join('') + '</ul>';
+
+  var saved = c.mrpTotal - c.subtotal;
+  sum.querySelector('[data-sum-sub]').textContent = inr(c.subtotal);
+  sum.querySelector('[data-sum-saved-row]').hidden = saved <= 0;
+  sum.querySelector('[data-sum-saved]').textContent = '\u2212 ' + inr(saved);
+  sum.querySelector('[data-sum-ship]').textContent = c.subtotal >= 499 ? 'Free' : inr(49);
+  sum.querySelector('[data-sum-total]').textContent = inr(c.subtotal + (c.subtotal >= 499 ? 0 : 49));
+});
+
+// the page list uses the same controls as the drawer
+document.addEventListener('click', function (e) {
+  var li = e.target.closest('[data-mg-page-lines] .mg-line');
+  if (!li) return;
+  var c = window.MGCart.get();
+  var line = c.items.filter(function (i) { return String(i.key) === String(li.dataset.key); })[0];
+  if (!line) return;
+  var d = 0;
+  if (e.target.closest('[data-mg-inc]')) d = line.qty + 1;
+  else if (e.target.closest('[data-mg-dec]')) d = line.qty - 1;
+  else if (e.target.closest('[data-mg-remove]')) d = 0;
+  else return;
+  window.MGCart.change(li.dataset.key, d).then(window.MGCart.refresh);
+});
+</script>
+</body>
+</html>
